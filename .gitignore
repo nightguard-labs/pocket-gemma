@@ -1,0 +1,7 @@
+vendor/
+build/
+*.xcodeproj
+*.gguf
+PocketGemma/Info.plist
+PocketGemma/PocketGemma.entitlements
+.DS_Store
